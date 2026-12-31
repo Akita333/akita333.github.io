@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en" data-theme="dark" style="--fade:900ms">
+<head>
+<meta charset="utf-8">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#111310">
+<title>Explorations — Yujin Chen</title>
+<meta name="description" content="Explorations by Yujin Chen — EmbroidVR, Europa Breath, Drawing &amp; Painting.">
+<meta name="author" content="Yujin Chen">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Explorations — Yujin Chen">
+<meta property="og:description" content="Explorations by Yujin Chen — EmbroidVR, Europa Breath, Drawing &amp; Painting.">
+<script>
+(() => {
+  const root = document.documentElement;
+  if (location.protocol === 'file:' && window === window.top) root.classList.add('local-file');
+  let theme = new URLSearchParams(location.search).get('theme');
+  try { theme = theme || localStorage.getItem('yujin-theme'); } catch (_) {}
+  if (theme === 'light' || theme === 'dark') root.dataset.theme = theme;
+  root.classList.add('js');
+})();
+</script>
+<link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="assets/favicon-64.png" type="image/png" sizes="64x64">
+<link rel="apple-touch-icon" href="assets/favicon-180.png">
+<link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css?v=0347508d61">
+<script src="app.js?v=0347508d61" defer></script>
+</head>
+<body id="top" class="explorations-page">
+
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner wrap">
+    <a class="wordmark" href="index.html" aria-label="Yujin Chen portfolio, home"><svg class="star" viewBox="0 0 40 44" aria-hidden="true"><path d="M20 1Q22.3 19.3 39 22Q22.3 24.7 20 43Q17.7 24.7 1 22Q17.7 19.3 20 1Z"/></svg><span>Yujin Chen</span></a>
+    <nav aria-label="Main navigation"><a class="nav-link" href="projects.html">Projects</a><a class="nav-link" href="explorations.html" aria-current="page">Explorations</a><a class="nav-link" href="about.html">About</a></nav>
+    <button class="theme-toggle" type="button" aria-label="Switch to light mode">
+      <svg class="icon sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.3"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4.2 4.2l2.1 2.1m11.4 11.4 2.1 2.1M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg><svg class="icon moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 13.3A9.2 9.2 0 0 1 10.7 3a9.2 9.2 0 1 0 10.3 10.3Z"/></svg><span class="theme-label">Day</span>
+    </button>
+  </div>
+</header>
+<main id="main">
+<div class="page-heading listing-wrap"><h1>Explorations<span class="accent-dot">.</span></h1></div>
+<section class="listing-wrap" aria-label="Explorations">
+  <div class="work-grid explorations-grid">
+  <article class="work-card exploration-card" style="--i:0">
+    <a class="work-card-link" href="explorations/embroidvr.html" aria-labelledby="title-embroidvr" aria-describedby="summary-embroidvr">
+      <div class="cover cover-embroidvr"><img src="assets/covers/embroidvr.webp" alt="A headset user reaches towards an embroidered scroll in a virtual palace." width="1824" height="986" loading="eager" decoding="async" fetchpriority="high" srcset="assets/covers/embroidvr-sm.webp 864w, assets/covers/embroidvr.webp 1824w" sizes="(max-width: 680px) 92vw, (max-width: 1520px) 45vw, 680px"></div>
+      <div class="work-card-copy">
+        <h2 id="title-embroidvr">EmbroidVR</h2>
+        <div class="card-details" id="summary-embroidvr"><div>
+          <span class="work-card-category"><span>VR Experience</span> <span><span class="keyword-divider" aria-hidden="true">· </span>Interaction Design</span></span>
+          <p>A Narrative VR Experience for Beijing Embroidery</p>
+        </div></div>
+      </div>
+    </a>
+  </article>
+  <article class="work-card exploration-card" style="--i:1">
+    <a class="work-card-link" href="explorations/europa-breath.html" aria-labelledby="title-europa-breath" aria-describedby="summary-europa-breath">
+      <div class="cover cover-europa-breath"><img src="assets/covers/europa.webp" alt="A translucent iris surrounded by suspended cylinders and an outer ring of ice-like panels." width="1920" height="1080" loading="eager" decoding="async" srcset="assets/covers/europa-sm.webp 860w, assets/covers/europa.webp 1920w" sizes="(max-width: 680px) 92vw, (max-width: 1520px) 45vw, 680px"></div>
+      <div class="work-card-copy">
+        <h2 id="title-europa-breath">Europa Breath</h2>
+        <div class="card-details" id="summary-europa-breath"><div>
+          <span class="work-card-category"><span>Kinetic Installation</span> <span><span class="keyword-divider" aria-hidden="true">· </span>Extreme Environment Design</span></span>
+          <p>A kinetic installation for Europa</p>
+        </div></div>
+      </div>
+    </a>
+  </article>
+  <article class="work-card exploration-card" style="--i:2">
+    <a class="work-card-link" href="explorations/drawing-painting.html" aria-labelledby="title-drawing-painting" aria-describedby="summary-drawing-painting">
+      <div class="cover cover-drawing-painting"><img src="assets/covers/drawing.webp" alt="A windswept portrait in warm evening light." width="2400" height="1697" loading="lazy" decoding="async" srcset="assets/covers/drawing-sm.webp 860w, assets/covers/drawing.webp 2400w" sizes="(max-width: 680px) 92vw, (max-width: 1520px) 45vw, 680px"></div>
+      <div class="work-card-copy">
+        <h2 id="title-drawing-painting">Drawing <span class="amp">&amp;</span> Painting</h2>
+        <div class="card-details" id="summary-drawing-painting"><div>
+          <span class="work-card-category"><span>Illustration</span> <span><span class="keyword-divider" aria-hidden="true">· </span>Mural Designs</span></span>
+          <p>Personal illustrations and mural designs.</p>
+        </div></div>
+      </div>
+    </a>
+  </article>
+</div>
+</section>
+</main>
+<footer class="site-footer wrap">
+  <div class="footer-contact"><span>Get in touch</span><a href="mailto:astraiachenyj9@gmail.com">astraiachenyj9@gmail.com</a></div>
+  <small>© 2026 Yujin Chen</small>
+  <nav class="footer-actions" aria-label="Footer navigation">
+    <a class="underlink" href="assets/documents/Yujin-Chen-Resume.pdf" target="_blank" rel="noopener">Resume<svg class="icon diagonal" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 20 20 4M5 4h15v15"/></svg></a>
+    <a class="underlink back-top" href="#top">Back to top<svg class="icon up" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21V3M4 11l8-8 8 8"/></svg></a>
+  </nav>
+</footer>
+<dialog class="lightbox" aria-label="Image viewer">
+  <div class="viewer-head">
+    <p class="lightbox-caption" id="lightbox-caption"></p>
+    <div class="viewer-actions">
+      <button type="button" class="lightbox-zoom">Zoom in</button>
+      <button type="button" class="lightbox-close" aria-label="Close image viewer"><svg class="icon close" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 5l14 14M19 5 5 19"/></svg><span>Close</span></button>
+    </div>
+  </div>
+  <div class="lightbox-scroll" tabindex="0" aria-label="Image. Press Enter to change magnification."></div>
+  <div class="viewer-foot">
+    <div class="viewer-pages" hidden><button class="round-control gallery-arrow" type="button" data-step="-1" aria-label="Previous image"><svg class="icon left" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 12H3m8-8-8 8 8 8"/></svg></button><span class="image-counter" aria-live="polite"></span><button class="round-control gallery-arrow" type="button" data-step="1" aria-label="Next image"><svg class="icon right" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 12h18M13 4l8 8-8 8"/></svg></button></div>
+    <p class="viewer-hint">Select the image to zoom</p>
+  </div>
+</dialog>
+</body>
+</html>

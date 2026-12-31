@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en" data-theme="dark" style="--fade:900ms">
+<head>
+<meta charset="utf-8">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#111310">
+<title>Projects — Yujin Chen</title>
+<meta name="description" content="Projects by Yujin Chen — Beneath the Sea, RIPPLE, SoundScape, FloraEcho.">
+<meta name="author" content="Yujin Chen">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Projects — Yujin Chen">
+<meta property="og:description" content="Projects by Yujin Chen — Beneath the Sea, RIPPLE, SoundScape, FloraEcho.">
+<script>
+(() => {
+  const root = document.documentElement;
+  if (location.protocol === 'file:' && window === window.top) root.classList.add('local-file');
+  let theme = new URLSearchParams(location.search).get('theme');
+  try { theme = theme || localStorage.getItem('yujin-theme'); } catch (_) {}
+  if (theme === 'light' || theme === 'dark') root.dataset.theme = theme;
+  root.classList.add('js');
+})();
+</script>
+<link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="assets/favicon-64.png" type="image/png" sizes="64x64">
+<link rel="apple-touch-icon" href="assets/favicon-180.png">
+<link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css?v=0347508d61">
+<script src="app.js?v=0347508d61" defer></script>
+</head>
+<body id="top" class="projects-page">
+
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner wrap">
+    <a class="wordmark" href="index.html" aria-label="Yujin Chen portfolio, home"><svg class="star" viewBox="0 0 40 44" aria-hidden="true"><path d="M20 1Q22.3 19.3 39 22Q22.3 24.7 20 43Q17.7 24.7 1 22Q17.7 19.3 20 1Z"/></svg><span>Yujin Chen</span></a>
+    <nav aria-label="Main navigation"><a class="nav-link" href="projects.html" aria-current="page">Projects</a><a class="nav-link" href="explorations.html">Explorations</a><a class="nav-link" href="about.html">About</a></nav>
+    <button class="theme-toggle" type="button" aria-label="Switch to light mode">
+      <svg class="icon sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.3"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4.2 4.2l2.1 2.1m11.4 11.4 2.1 2.1M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg><svg class="icon moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 13.3A9.2 9.2 0 0 1 10.7 3a9.2 9.2 0 1 0 10.3 10.3Z"/></svg><span class="theme-label">Day</span>
+    </button>
+  </div>
+</header>
+<main id="main">
+<div class="page-heading listing-wrap"><h1>Projects<span class="accent-dot">.</span></h1></div>
+<section class="listing-wrap" aria-label="Projects">
+  <div class="work-grid projects-grid">
+  <article class="work-card project-card" style="--i:0">
+    <a class="work-card-link" href="projects/beneath-the-sea.html" aria-labelledby="title-beneath-the-sea" aria-describedby="summary-beneath-the-sea">
+      <div class="cover cover-beneath-the-sea"><img src="assets/covers/sea.webp" alt="A lighthouse shines over glass domes on the seabed." width="2400" height="1600" loading="eager" decoding="async" fetchpriority="high" srcset="assets/covers/sea-sm.webp 900w, assets/covers/sea.webp 2400w" sizes="(max-width: 680px) 92vw, (max-width: 1520px) 45vw, 680px"></div>
+      <div class="work-card-copy">
+        <h2 id="title-beneath-the-sea">Beneath the Sea</h2>
+        <div class="card-details" id="summary-beneath-the-sea"><div>
+          <span class="work-card-category"><span>Immersive Experience</span> <span><span class="keyword-divider" aria-hidden="true">· </span>VR Narrative</span></span>
+          <p>An Immersive VR Narrative on Climate Displacement</p>
+        </div></div>
+      </div>
+    </a>
+  </article>
+  <article class="work-card project-card" style="--i:1">
+    <a class="work-card-link" href="projects/ripple.html" aria-labelledby="title-ripple" aria-describedby="summary-ripple">
+      <div class="cover cover-ripple"><img src="assets/covers/ripple.webp" alt="A laptop wired to a round, pressure-sensitive music controller." width="2400" height="1600" loading="eager" decoding="async" srcset="assets/covers/ripple-sm.webp 900w, assets/covers/ripple.webp 2400w" sizes="(max-width: 680px) 92vw, (max-width: 1520px) 45vw, 680px"></div>
+      <div class="work-card-copy">
+        <h2 id="title-ripple">RIPPLE</h2>
+        <div class="card-details" id="summary-ripple"><div>
+          <span class="work-card-category"><span>HCI</span> <span><span class="keyword-divider" aria-hidden="true">· </span>Product Design</span></span>
+          <p>A Tangible Interface for Early Music Exploration</p>
+        </div></div>
+      </div>
+    </a>
+  </article>
+  <article class="work-card project-card" style="--i:2">
+    <a class="work-card-link" href="projects/soundscape.html" aria-labelledby="title-soundscape" aria-describedby="summary-soundscape">
+      <div class="cover cover-soundscape"><img src="assets/covers/soundscape.webp" alt="A faceted canopy arches over people in a tree-lined park." width="2400" height="1600" loading="lazy" decoding="async" srcset="assets/covers/soundscape-sm.webp 900w, assets/covers/soundscape.webp 2400w" sizes="(max-width: 680px) 92vw, (max-width: 1520px) 45vw, 680px"></div>
+      <div class="work-card-copy">
+        <h2 id="title-soundscape">SoundScape</h2>
+        <div class="card-details" id="summary-soundscape"><div>
+          <span class="work-card-category"><span>Interactive Installation</span> <span><span class="keyword-divider" aria-hidden="true">· </span>Spatial Design</span></span>
+          <p>A Sound-Responsive Spatial Installation</p>
+        </div></div>
+      </div>
+    </a>
+  </article>
+  <article class="work-card project-card" style="--i:3">
+    <a class="work-card-link" href="projects/floraecho.html" aria-labelledby="title-floraecho" aria-describedby="summary-floraecho">
+      <div class="cover cover-floraecho"><img src="assets/covers/flora.webp" alt="The plant pot, petal mechanism and sensor circuit connected to a laptop." width="2400" height="1800" loading="lazy" decoding="async" srcset="assets/covers/flora-sm.webp 900w, assets/covers/flora.webp 2400w" sizes="(max-width: 680px) 92vw, (max-width: 1520px) 45vw, 680px"></div>
+      <div class="work-card-copy">
+        <h2 id="title-floraecho">FloraEcho</h2>
+        <div class="card-details" id="summary-floraecho"><div>
+          <span class="work-card-category"><span>HCI</span> <span><span class="keyword-divider" aria-hidden="true">· </span>Product Design</span></span>
+          <p>A Multisensory Feedback Device for Plant Care</p>
+        </div></div>
+      </div>
+    </a>
+  </article>
+</div>
+</section>
+</main>
+<footer class="site-footer wrap">
+  <div class="footer-contact"><span>Get in touch</span><a href="mailto:astraiachenyj9@gmail.com">astraiachenyj9@gmail.com</a></div>
+  <small>© 2026 Yujin Chen</small>
+  <nav class="footer-actions" aria-label="Footer navigation">
+    <a class="underlink" href="assets/documents/Yujin-Chen-Resume.pdf" target="_blank" rel="noopener">Resume<svg class="icon diagonal" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 20 20 4M5 4h15v15"/></svg></a>
+    <a class="underlink back-top" href="#top">Back to top<svg class="icon up" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21V3M4 11l8-8 8 8"/></svg></a>
+  </nav>
+</footer>
+<dialog class="lightbox" aria-label="Image viewer">
+  <div class="viewer-head">
+    <p class="lightbox-caption" id="lightbox-caption"></p>
+    <div class="viewer-actions">
+      <button type="button" class="lightbox-zoom">Zoom in</button>
+      <button type="button" class="lightbox-close" aria-label="Close image viewer"><svg class="icon close" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 5l14 14M19 5 5 19"/></svg><span>Close</span></button>
+    </div>
+  </div>
+  <div class="lightbox-scroll" tabindex="0" aria-label="Image. Press Enter to change magnification."></div>
+  <div class="viewer-foot">
+    <div class="viewer-pages" hidden><button class="round-control gallery-arrow" type="button" data-step="-1" aria-label="Previous image"><svg class="icon left" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 12H3m8-8-8 8 8 8"/></svg></button><span class="image-counter" aria-live="polite"></span><button class="round-control gallery-arrow" type="button" data-step="1" aria-label="Next image"><svg class="icon right" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 12h18M13 4l8 8-8 8"/></svg></button></div>
+    <p class="viewer-hint">Select the image to zoom</p>
+  </div>
+</dialog>
+</body>
+</html>

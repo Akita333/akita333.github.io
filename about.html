@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en" data-theme="dark" style="--fade:900ms">
+<head>
+<meta charset="utf-8">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#111310">
+<title>About — Yujin Chen</title>
+<meta name="description" content="I study Product Design at Tsinghua University. My work spans physical interaction, immersive experiences, and creative technology.">
+<meta name="author" content="Yujin Chen">
+<meta property="og:type" content="website">
+<meta property="og:title" content="About — Yujin Chen">
+<meta property="og:description" content="I study Product Design at Tsinghua University. My work spans physical interaction, immersive experiences, and creative technology.">
+<script>
+(() => {
+  const root = document.documentElement;
+  if (location.protocol === 'file:' && window === window.top) root.classList.add('local-file');
+  let theme = new URLSearchParams(location.search).get('theme');
+  try { theme = theme || localStorage.getItem('yujin-theme'); } catch (_) {}
+  if (theme === 'light' || theme === 'dark') root.dataset.theme = theme;
+  root.classList.add('js');
+})();
+</script>
+<link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="assets/favicon-64.png" type="image/png" sizes="64x64">
+<link rel="apple-touch-icon" href="assets/favicon-180.png">
+<link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css?v=0347508d61">
+<script src="app.js?v=0347508d61" defer></script>
+</head>
+<body id="top" class="about-page">
+
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner wrap">
+    <a class="wordmark" href="index.html" aria-label="Yujin Chen portfolio, home"><svg class="star" viewBox="0 0 40 44" aria-hidden="true"><path d="M20 1Q22.3 19.3 39 22Q22.3 24.7 20 43Q17.7 24.7 1 22Q17.7 19.3 20 1Z"/></svg><span>Yujin Chen</span></a>
+    <nav aria-label="Main navigation"><a class="nav-link" href="projects.html">Projects</a><a class="nav-link" href="explorations.html">Explorations</a><a class="nav-link" href="about.html" aria-current="page">About</a></nav>
+    <button class="theme-toggle" type="button" aria-label="Switch to light mode">
+      <svg class="icon sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.3"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4.2 4.2l2.1 2.1m11.4 11.4 2.1 2.1M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg><svg class="icon moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 13.3A9.2 9.2 0 0 1 10.7 3a9.2 9.2 0 1 0 10.3 10.3Z"/></svg><span class="theme-label">Day</span>
+    </button>
+  </div>
+</header>
+<main id="main">
+<section class="about-top wrap">
+  <figure class="portrait"><img src="assets/images/portrait.jpg" alt="Yujin Chen in New York" loading="eager" decoding="async"></figure>
+  <div class="about-copy"><h1>Hi, I’m Yujin<span class="accent-dot">.</span></h1>
+    <p class="body-large">I study Product Design at Tsinghua University. My work spans physical interaction, immersive experiences, and creative technology.</p><p>I explore how the design of interactions and feedback shapes human perception and experience, and how these experiences influence the way people understand, engage with, and relate to the world around them. Through making and testing prototypes, I investigate these questions in everyday, social, and environmental contexts.</p>
+    <a class="underlink" href="assets/documents/Yujin-Chen-Resume.pdf" target="_blank" rel="noopener">Resume<svg class="icon diagonal" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 20 20 4M5 4h15v15"/></svg></a>
+  </div>
+</section>
+<section class="about-section wrap"><h2>Education</h2><div><div class="education-row"><div><h3>Tsinghua University</h3><p>Bachelor of Arts, Product Design</p></div><p class="dates">Aug. 2023 – Jul. 2027 (Expected)</p></div><div class="education-row"><div><h3>Cornell University</h3><p>Exchange Student, Information Science, Systems, and Technology</p></div><p class="dates">Aug. – Dec. 2025</p></div></div></section>
+<section class="about-section wrap"><h2>Experience</h2><div><article class="experience-row"><div class="experience-heading"><h3>Tencent · Platform and Content Group</h3><p class="dates">Jun. – Sept. 2026</p></div><p class="experience-role">Product Planning Intern</p><p>I worked on Qzone’s content recommendations and social interactions, from user research and product requirements to A/B testing. My work included recommendations for low-activity users and improvements to the follow and recommend flows.</p></article><article class="experience-row"><div class="experience-heading"><h3>Bosch · Smart Life Technology</h3><p class="dates">Jun. – Aug. 2025</p></div><p class="experience-role">Product Design Intern</p><p>I led user research and product definition for an AI-powered smart crib and learning desk, then developed interaction flows and product designs. I also created demonstration materials for an AI Agent product launch.</p></article><article class="experience-row"><div class="experience-heading"><h3>The Future Laboratory, Tsinghua University</h3><p class="dates">May 2026 – Present</p></div><p class="experience-role">UX <span class="amp">&amp;</span> Design Researcher</p><p>I worked with the research team to improve a multimodal device for people with dysphagia, refining its structure and interactions through user feedback and testing. I also co-authored a paper submitted to ACM CHI 2027.</p></article><article class="experience-row"><div class="experience-heading"><h3>Traditional Crafts and Materials Lab, Tsinghua University</h3><p class="dates">Mar. – Jul. 2026</p></div><p class="experience-role">VR Game <span class="amp">&amp;</span> Interaction Designer</p><p>I contributed to the Beijing embroidery VR experience, developing and refining interactions, UI visuals, and in-scene guidance.</p></article></div></section>
+<section class="about-section wrap"><h2>Skills <span class="amp">&amp;</span> tools</h2><div><div class="skill-row"><h3>Design <span class="amp">&amp;</span> prototyping</h3><p>Figma, Photoshop, Illustrator, Procreate</p></div><div class="skill-row"><h3>Creative coding</h3><p>Python, C++, HTML / CSS / JavaScript, p5.js, Arduino</p></div><div class="skill-row"><h3>Immersive <span class="amp">&amp;</span> 3D</h3><p>Unity, Unreal Engine, Blender, Rhino, KeyShot</p></div><div class="skill-row"><h3>Sound <span class="amp">&amp;</span> moving image</h3><p>Premiere Pro, After Effects, Audition</p></div><div class="skill-row"><h3>AI-assisted making</h3><p>Google AI Studio, Antigravity, v0, Midjourney, Seedance, Tripo 3D</p></div></div></section>
+<section class="about-section wrap" id="beyond">
+  <div class="beyond-intro"><h2>Beyond Design</h2><p>I’ve worked on the sound crew for three university musicals, from checking microphones before a show to mixing live sound. Away from the theatre, I like painting, travelling and trying new sports.</p></div>
+  <div class="beyond-content"><div class="carousel carousel-photos" role="region" aria-roledescription="carousel" aria-label="Photo gallery" data-autoplay="3300">
+  <div class="carousel-track"><div class="carousel-slide is-current" role="group" aria-roledescription="slide" aria-label="1 of 6"><a class="image-open " href="assets/images/beyond-theatre.jpg" data-image="assets/images/beyond-theatre.jpg" data-set="photos" data-caption="With the cast and crew after our musical" aria-label="Enlarge image, A group photo with the cast and crew after our musical." aria-haspopup="dialog"><img src="assets/images/beyond-theatre.jpg" alt="A group photo with the cast and crew after our musical." loading="lazy" decoding="async"><span class="image-enlarge" aria-hidden="true"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7"/></svg></span></a><p class="photo-caption">With the cast and crew after our musical</p></div><div class="carousel-slide" role="group" aria-roledescription="slide" aria-label="2 of 6" aria-hidden="true" inert><a class="image-open " href="assets/images/beyond-curling.jpg" data-image="assets/images/beyond-curling.jpg" data-set="photos" data-caption="Trying curling" aria-label="Enlarge image, Trying curling on the ice" aria-haspopup="dialog"><img src="assets/images/beyond-curling.jpg" alt="Trying curling on the ice" loading="lazy" decoding="async"><span class="image-enlarge" aria-hidden="true"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7"/></svg></span></a><p class="photo-caption">Trying curling</p></div><div class="carousel-slide" role="group" aria-roledescription="slide" aria-label="3 of 6" aria-hidden="true" inert><a class="image-open " href="assets/images/beyond-travel.jpg" data-image="assets/images/beyond-travel.jpg" data-set="photos" data-caption="On a trip" aria-label="Enlarge image, Photographing the city skyline at sunset on a trip." aria-haspopup="dialog"><img src="assets/images/beyond-travel.jpg" alt="Photographing the city skyline at sunset on a trip." loading="lazy" decoding="async"><span class="image-enlarge" aria-hidden="true"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7"/></svg></span></a><p class="photo-caption">On a trip</p></div><div class="carousel-slide" role="group" aria-roledescription="slide" aria-label="4 of 6" aria-hidden="true" inert><a class="image-open " href="assets/images/beyond-painting.jpg" data-image="assets/images/beyond-painting.jpg" data-set="photos" data-caption="Painting a mural" aria-label="Enlarge image, Painting a yellow star on an outdoor wall." aria-haspopup="dialog"><img src="assets/images/beyond-painting.jpg" alt="Painting a yellow star on an outdoor wall." loading="lazy" decoding="async"><span class="image-enlarge" aria-hidden="true"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7"/></svg></span></a><p class="photo-caption">Painting a mural</p></div><div class="carousel-slide" role="group" aria-roledescription="slide" aria-label="5 of 6" aria-hidden="true" inert><a class="image-open " href="assets/images/beyond-fishing.jpg" data-image="assets/images/beyond-fishing.jpg" data-set="photos" data-caption="Trying fishing" aria-label="Enlarge image, Fishing on a sunny afternoon" aria-haspopup="dialog"><img src="assets/images/beyond-fishing.jpg" alt="Fishing on a sunny afternoon" loading="lazy" decoding="async"><span class="image-enlarge" aria-hidden="true"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7"/></svg></span></a><p class="photo-caption">Trying fishing</p></div><div class="carousel-slide" role="group" aria-roledescription="slide" aria-label="6 of 6" aria-hidden="true" inert><a class="image-open " href="assets/images/beyond-sound.jpg" data-image="assets/images/beyond-sound.jpg" data-set="photos" data-caption="Mixing sound backstage" aria-label="Enlarge image, Working at the sound console during a musical production" aria-haspopup="dialog"><img src="assets/images/beyond-sound.jpg" alt="Working at the sound console during a musical production" loading="lazy" decoding="async"><span class="image-enlarge" aria-hidden="true"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7"/></svg></span></a><p class="photo-caption">Mixing sound backstage</p></div></div>
+  <div class="carousel-controls"><button class="round-control gallery-arrow" type="button" data-step="-1" aria-label="Previous photo"><svg class="icon left" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 12H3m8-8-8 8 8 8"/></svg></button><div class="carousel-dots"><button type="button" class="carousel-dot" data-index="0" aria-label="Show photo 1" aria-current="true"><span></span></button><button type="button" class="carousel-dot" data-index="1" aria-label="Show photo 2"><span></span></button><button type="button" class="carousel-dot" data-index="2" aria-label="Show photo 3"><span></span></button><button type="button" class="carousel-dot" data-index="3" aria-label="Show photo 4"><span></span></button><button type="button" class="carousel-dot" data-index="4" aria-label="Show photo 5"><span></span></button><button type="button" class="carousel-dot" data-index="5" aria-label="Show photo 6"><span></span></button></div><button class="round-control gallery-arrow" type="button" data-step="1" aria-label="Next photo"><svg class="icon right" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 12h18M13 4l8 8-8 8"/></svg></button></div>
+</div></div>
+</section>
+</main>
+<footer class="site-footer wrap">
+  <div class="footer-contact"><span>Get in touch</span><a href="mailto:astraiachenyj9@gmail.com">astraiachenyj9@gmail.com</a></div>
+  <small>© 2026 Yujin Chen</small>
+  <nav class="footer-actions" aria-label="Footer navigation">
+    <a class="underlink" href="assets/documents/Yujin-Chen-Resume.pdf" target="_blank" rel="noopener">Resume<svg class="icon diagonal" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 20 20 4M5 4h15v15"/></svg></a>
+    <a class="underlink back-top" href="#top">Back to top<svg class="icon up" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21V3M4 11l8-8 8 8"/></svg></a>
+  </nav>
+</footer>
+<dialog class="lightbox" aria-label="Image viewer">
+  <div class="viewer-head">
+    <p class="lightbox-caption" id="lightbox-caption"></p>
+    <div class="viewer-actions">
+      <button type="button" class="lightbox-zoom">Zoom in</button>
+      <button type="button" class="lightbox-close" aria-label="Close image viewer"><svg class="icon close" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 5l14 14M19 5 5 19"/></svg><span>Close</span></button>
+    </div>
+  </div>
+  <div class="lightbox-scroll" tabindex="0" aria-label="Image. Press Enter to change magnification."></div>
+  <div class="viewer-foot">
+    <div class="viewer-pages" hidden><button class="round-control gallery-arrow" type="button" data-step="-1" aria-label="Previous image"><svg class="icon left" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 12H3m8-8-8 8 8 8"/></svg></button><span class="image-counter" aria-live="polite"></span><button class="round-control gallery-arrow" type="button" data-step="1" aria-label="Next image"><svg class="icon right" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 12h18M13 4l8 8-8 8"/></svg></button></div>
+    <p class="viewer-hint">Select the image to zoom</p>
+  </div>
+</dialog>
+</body>
+</html>

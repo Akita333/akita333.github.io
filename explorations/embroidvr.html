@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en" data-theme="dark" style="--fade:900ms">
+<head>
+<meta charset="utf-8">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#111310">
+<title>EmbroidVR — Yujin Chen</title>
+<meta name="description" content="A Narrative VR Experience for Beijing Embroidery">
+<meta name="author" content="Yujin Chen">
+<meta property="og:type" content="website">
+<meta property="og:title" content="EmbroidVR — Yujin Chen">
+<meta property="og:description" content="A Narrative VR Experience for Beijing Embroidery">
+<script>
+(() => {
+  const root = document.documentElement;
+  if (location.protocol === 'file:' && window === window.top) root.classList.add('local-file');
+  let theme = new URLSearchParams(location.search).get('theme');
+  try { theme = theme || localStorage.getItem('yujin-theme'); } catch (_) {}
+  if (theme === 'light' || theme === 'dark') root.dataset.theme = theme;
+  root.classList.add('js');
+})();
+</script>
+<link rel="icon" href="../assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="../assets/favicon-64.png" type="image/png" sizes="64x64">
+<link rel="apple-touch-icon" href="../assets/favicon-180.png">
+<link rel="preload" href="../assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../styles.css?v=0347508d61">
+<script src="../app.js?v=0347508d61" defer></script>
+</head>
+<body id="top" class="detail-page">
+
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner wrap">
+    <a class="wordmark" href="../index.html" aria-label="Yujin Chen portfolio, home"><svg class="star" viewBox="0 0 40 44" aria-hidden="true"><path d="M20 1Q22.3 19.3 39 22Q22.3 24.7 20 43Q17.7 24.7 1 22Q17.7 19.3 20 1Z"/></svg><span>Yujin Chen</span></a>
+    <nav aria-label="Main navigation"><a class="nav-link" href="../projects.html">Projects</a><a class="nav-link" href="../explorations.html" aria-current="location">Explorations</a><a class="nav-link" href="../about.html">About</a></nav>
+    <button class="theme-toggle" type="button" aria-label="Switch to light mode">
+      <svg class="icon sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.3"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4.2 4.2l2.1 2.1m11.4 11.4 2.1 2.1M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg><svg class="icon moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 13.3A9.2 9.2 0 0 1 10.7 3a9.2 9.2 0 1 0 10.3 10.3Z"/></svg><span class="theme-label">Day</span>
+    </button>
+  </div>
+</header>
+<main id="main">
+<section class="detail-intro project-heading wrap">
+  <div class="detail-topline">
+    <a class="back-link" href="../explorations.html"><svg class="icon left" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 12H3m8-8-8 8 8 8"/></svg>All explorations</a>
+    <span class="project-work">Team project</span>
+  </div>
+  <h1>EmbroidVR<span class="accent-dot">.</span></h1>
+  <div class="project-overview">
+    <div class="project-copy"><p class="project-abstract">EmbroidVR is a narrative-driven VR experience that introduces Beijing Embroidery through exploration, hands-on creation, and contextual application. Across three stages, users move from discovering Jingxiu patterns to creating their own motifs and applying them within virtual cultural scenes.</p><p class="project-role"><strong>My role</strong> I designed and developed key interactions across the VR scenes, including object manipulation, task guidance, and scene transitions.</p></div>
+    <aside class="project-facts" aria-label="Project details">
+      <p class="project-keywords"><span>VR Experience</span> <span><span class="keyword-divider" aria-hidden="true">· </span>Interaction Design</span></p>
+      <dl><div><dt>Tools</dt><dd>Unity, PICO 4, generative AI, API integration</dd></div></dl>
+    </aside>
+  </div>
+</section>
+<div class="detail-hero wrap hero-embroidvr"><figure class="page-figure" data-art="covers/embroidvr"><a class="image-open " href="../assets/covers/embroidvr.webp" data-image="../assets/covers/embroidvr.webp" data-set="story" data-caption="A headset user reaches towards an embroidered scroll in a virtual palace." aria-label="Enlarge image, A headset user reaches towards an embroidered scroll in a virtual palace." aria-haspopup="dialog"><img src="../assets/covers/embroidvr.webp" alt="A headset user reaches towards an embroidered scroll in a virtual palace." width="1824" height="986" loading="eager" decoding="async" fetchpriority="high" srcset="../assets/covers/embroidvr-sm.webp 864w, ../assets/covers/embroidvr.webp 1824w" sizes="(max-width: 1520px) 91vw, 1360px"><span class="image-enlarge" aria-hidden="true"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7"/></svg></span></a></figure></div>
+<div class="story exploration-story wrap"><section id="palace" class="chapter ">
+  <div class="chapter-intro"><div><p class="eyebrow">Act I</p><h2>The Royal Palace</h2></div>
+    <p>After entering the palace, users freely examine exemplar embroideries via hotspot interactions. Selecting a motif triggers contextual narration about origins, techniques, and stylistic features. The act culminates in the discovery of a historically significant yet unfinished motif.</p></div>
+  <div class="chapter-media count-2"><figure class="page-figure" data-art="embroidvr/palace"><a class="image-open " href="../assets/embroidvr/palace.webp" data-image="../assets/embroidvr/palace.webp" data-set="story" data-caption="Palace Exterior" aria-label="Enlarge image, Palace Exterior" aria-haspopup="dialog"><img src="../assets/embroidvr/palace.webp" alt="Palace Exterior" width="1600" height="789" loading="lazy" decoding="async" srcset="../assets/embroidvr/palace-sm.webp 800w, ../assets/embroidvr/palace.webp 1600w" sizes="(max-width: 740px) 92vw, (max-width: 1480px) 44vw, 660px"><span class="image-enlarge" aria-hidden="true"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7"/></svg></span></a><figcaption>Palace Exterior</figcaption></figure><figure class="page-figure" data-art="embroidvr/gallery"><a class="image-open " href="../assets/embroidvr/gallery.webp" data-image="../assets/embroidvr/gallery.webp" data-set="story" data-caption="Palace Gallery" aria-label="Enlarge image, Palace Gallery" aria-haspopup="dialog"><img src="../assets/embroidvr/gallery.webp" alt="Palace Gallery" width="1600" height="789" loading="lazy" decoding="async" srcset="../assets/embroidvr/gallery-sm.webp 800w, ../assets/embroidvr/gallery.webp 1600w" sizes="(max-width: 740px) 92vw, (max-width: 1480px) 44vw, 660px"><span class="image-enlarge" aria-hidden="true"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7"/></svg></span></a><figcaption>Palace Gallery</figcaption></figure></div>
+</section>
+<section id="workshop" class="chapter ">
+  <div class="chapter-intro"><div><p class="eyebrow">Act II</p><h2>The Artisan Workshop</h2></div>
+    <p>A courtyard studio with looms and sample scrolls introduces the folk practice setting. Users, framed as apprentice artisans, sketch motifs, trigger AI-generated embroidery, and practice simple stitching gestures.</p></div>
+  <div class="chapter-media count-2"><figure class="page-figure" data-art="embroidvr/workshop"><a class="image-open " href="../assets/embroidvr/workshop.webp" data-image="../assets/embroidvr/workshop.webp" data-set="story" data-caption="Artisan Workshop" aria-label="Enlarge image, Artisan Workshop" aria-haspopup="dialog"><img src="../assets/embroidvr/workshop.webp" alt="Artisan Workshop" width="1600" height="789" loading="lazy" decoding="async" srcset="../assets/embroidvr/workshop-sm.webp 800w, ../assets/embroidvr/workshop.webp 1600w" sizes="(max-width: 740px) 92vw, (max-width: 1480px) 44vw, 660px"><span class="image-enlarge" aria-hidden="true"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7"/></svg></span></a><figcaption>Artisan Workshop</figcaption></figure><figure class="page-figure" data-art="embroidvr/drawing"><a class="image-open " href="../assets/embroidvr/drawing.webp" data-image="../assets/embroidvr/drawing.webp" data-set="story" data-caption="Sketching a motif" aria-label="Enlarge image, Sketching a motif" aria-haspopup="dialog"><img src="../assets/embroidvr/drawing.webp" alt="Sketching a motif" width="2077" height="1165" loading="lazy" decoding="async" srcset="../assets/embroidvr/drawing-sm.webp 960w, ../assets/embroidvr/drawing.webp 2077w" sizes="(max-width: 740px) 92vw, (max-width: 1480px) 44vw, 660px"><span class="image-enlarge" aria-hidden="true"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7"/></svg></span></a><figcaption>Sketching a motif</figcaption></figure></div><div class="feature motif"><div class="feature-intro"><h3>AI Pattern Generation</h3><p>I contributed to the development of an AI-assisted sketch-to-embroidery workflow, transforming users’ simple drawings into Beijing embroidery-style patterns.</p></div><div class="motif-steps"><figure class="page-figure" data-art="embroidvr/line"><a class="image-open " href="../assets/embroidvr/line.webp" data-image="../assets/embroidvr/line.webp" data-set="story" data-caption="Input sketch" aria-label="Enlarge image, A simple line drawing of a bird on a branch." aria-haspopup="dialog"><img src="../assets/embroidvr/line.webp" alt="A simple line drawing of a bird on a branch." width="211" height="242" loading="lazy" decoding="async"><span class="image-enlarge" aria-hidden="true"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7"/></svg></span></a><figcaption>Input sketch</figcaption></figure><svg class="icon right" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 12h18M13 4l8 8-8 8"/></svg><figure class="page-figure" data-art="embroidvr/reference"><a class="image-open " href="../assets/embroidvr/reference.webp" data-image="../assets/embroidvr/reference.webp" data-set="story" data-caption="Style reference" aria-label="Enlarge image, An embroidered bird and peony on pink silk." aria-haspopup="dialog"><img src="../assets/embroidvr/reference.webp" alt="An embroidered bird and peony on pink silk." width="197" height="232" loading="lazy" decoding="async"><span class="image-enlarge" aria-hidden="true"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7"/></svg></span></a><figcaption>Style reference</figcaption></figure><svg class="icon right" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 12h18M13 4l8 8-8 8"/></svg><figure class="page-figure" data-art="embroidvr/motif"><a class="image-open " href="../assets/embroidvr/motif.webp" data-image="../assets/embroidvr/motif.webp" data-set="story" data-caption="Generated motif" aria-label="Enlarge image, The new bird and flower motif on deep blue fabric." aria-haspopup="dialog"><img src="../assets/embroidvr/motif.webp" alt="The new bird and flower motif on deep blue fabric." width="238" height="238" loading="lazy" decoding="async"><span class="image-enlarge" aria-hidden="true"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7"/></svg></span></a><figcaption>Generated motif</figcaption></figure></div></div>
+</section>
+<section id="stage" class="chapter wide">
+  <div class="chapter-intro"><div><p class="eyebrow">Act III</p><h2>The Opera Theatre</h2></div>
+    <p>User-generated embroidery motifs are applied to an on-stage costume. Users then select colors and mimic simple operatic gestures. When a similarity threshold is reached, a short performance and particle “curtain” effect are triggered.</p></div>
+  <div class="chapter-media count-1"><figure class="page-figure" data-art="embroidvr/stage"><a class="image-open " href="../assets/embroidvr/stage.webp" data-image="../assets/embroidvr/stage.webp" data-set="story" data-caption="Opera Stage" aria-label="Enlarge image, Opera Stage" aria-haspopup="dialog"><img src="../assets/embroidvr/stage.webp" alt="Opera Stage" width="1600" height="789" loading="lazy" decoding="async" srcset="../assets/embroidvr/stage-sm.webp 800w, ../assets/embroidvr/stage.webp 1600w" sizes="(max-width: 1520px) 91vw, 1360px"><span class="image-enlarge" aria-hidden="true"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7"/></svg></span></a><figcaption>Opera Stage</figcaption></figure></div>
+</section>
+<section id="interaction" class="chapter side">
+  <div class="chapter-intro"><div><p class="eyebrow">Evaluation</p><h2>Interaction Test</h2></div>
+    <p>Through user testing, I refined the interaction flow, guidance, and overall VR experience.</p></div>
+  <div class="chapter-media count-1"><figure class="page-figure" data-art="embroidvr/testing"><a class="image-open " href="../assets/embroidvr/testing.webp" data-image="../assets/embroidvr/testing.webp" data-set="story" data-caption="A participant during user testing." aria-label="Enlarge image, A test participant wearing a VR headset appears alongside the embroidered scene they see." aria-haspopup="dialog"><img src="../assets/embroidvr/testing.webp" alt="A test participant wearing a VR headset appears alongside the embroidered scene they see." width="2077" height="1165" loading="lazy" decoding="async" srcset="../assets/embroidvr/testing-sm.webp 960w, ../assets/embroidvr/testing.webp 2077w" sizes="(max-width: 740px) 92vw, (max-width: 1480px) 44vw, 660px"><span class="image-enlarge" aria-hidden="true"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7"/></svg></span></a><figcaption>A participant during user testing.</figcaption></figure></div>
+</section></div>
+</main>
+<footer class="site-footer wrap">
+  <div class="footer-contact"><span>Get in touch</span><a href="mailto:astraiachenyj9@gmail.com">astraiachenyj9@gmail.com</a></div>
+  <small>© 2026 Yujin Chen</small>
+  <nav class="footer-actions" aria-label="Footer navigation">
+    <a class="underlink" href="../assets/documents/Yujin-Chen-Resume.pdf" target="_blank" rel="noopener">Resume<svg class="icon diagonal" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 20 20 4M5 4h15v15"/></svg></a>
+    <a class="underlink back-top" href="#top">Back to top<svg class="icon up" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21V3M4 11l8-8 8 8"/></svg></a>
+  </nav>
+</footer>
+<dialog class="lightbox" aria-label="Image viewer">
+  <div class="viewer-head">
+    <p class="lightbox-caption" id="lightbox-caption"></p>
+    <div class="viewer-actions">
+      <button type="button" class="lightbox-zoom">Zoom in</button>
+      <button type="button" class="lightbox-close" aria-label="Close image viewer"><svg class="icon close" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 5l14 14M19 5 5 19"/></svg><span>Close</span></button>
+    </div>
+  </div>
+  <div class="lightbox-scroll" tabindex="0" aria-label="Image. Press Enter to change magnification."></div>
+  <div class="viewer-foot">
+    <div class="viewer-pages" hidden><button class="round-control gallery-arrow" type="button" data-step="-1" aria-label="Previous image"><svg class="icon left" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 12H3m8-8-8 8 8 8"/></svg></button><span class="image-counter" aria-live="polite"></span><button class="round-control gallery-arrow" type="button" data-step="1" aria-label="Next image"><svg class="icon right" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 12h18M13 4l8 8-8 8"/></svg></button></div>
+    <p class="viewer-hint">Select the image to zoom</p>
+  </div>
+</dialog>
+</body>
+</html>

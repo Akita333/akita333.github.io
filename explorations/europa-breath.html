@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en" data-theme="dark" style="--fade:900ms">
+<head>
+<meta charset="utf-8">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#111310">
+<title>Europa Breath — Yujin Chen</title>
+<meta name="description" content="A kinetic installation for Europa">
+<meta name="author" content="Yujin Chen">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Europa Breath — Yujin Chen">
+<meta property="og:description" content="A kinetic installation for Europa">
+<script>
+(() => {
+  const root = document.documentElement;
+  if (location.protocol === 'file:' && window === window.top) root.classList.add('local-file');
+  let theme = new URLSearchParams(location.search).get('theme');
+  try { theme = theme || localStorage.getItem('yujin-theme'); } catch (_) {}
+  if (theme === 'light' || theme === 'dark') root.dataset.theme = theme;
+  root.classList.add('js');
+})();
+</script>
+<link rel="icon" href="../assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="../assets/favicon-64.png" type="image/png" sizes="64x64">
+<link rel="apple-touch-icon" href="../assets/favicon-180.png">
+<link rel="preload" href="../assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../styles.css?v=0347508d61">
+<script src="../app.js?v=0347508d61" defer></script>
+</head>
+<body id="top" class="detail-page">
+
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner wrap">
+    <a class="wordmark" href="../index.html" aria-label="Yujin Chen portfolio, home"><svg class="star" viewBox="0 0 40 44" aria-hidden="true"><path d="M20 1Q22.3 19.3 39 22Q22.3 24.7 20 43Q17.7 24.7 1 22Q17.7 19.3 20 1Z"/></svg><span>Yujin Chen</span></a>
+    <nav aria-label="Main navigation"><a class="nav-link" href="../projects.html">Projects</a><a class="nav-link" href="../explorations.html" aria-current="location">Explorations</a><a class="nav-link" href="../about.html">About</a></nav>
+    <button class="theme-toggle" type="button" aria-label="Switch to light mode">
+      <svg class="icon sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.3"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4.2 4.2l2.1 2.1m11.4 11.4 2.1 2.1M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg><svg class="icon moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 13.3A9.2 9.2 0 0 1 10.7 3a9.2 9.2 0 1 0 10.3 10.3Z"/></svg><span class="theme-label">Day</span>
+    </button>
+  </div>
+</header>
+<main id="main">
+<section class="detail-intro project-heading wrap">
+  <div class="detail-topline">
+    <a class="back-link" href="../explorations.html"><svg class="icon left" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 12H3m8-8-8 8 8 8"/></svg>All explorations</a>
+    <span class="project-work">Team project</span>
+  </div>
+  <h1>Europa Breath<span class="accent-dot">.</span></h1>
+  <div class="project-overview">
+    <div class="project-copy"><p class="project-abstract">At the end of the 21st century, an unusually active solar cycle brings human civilization to the brink of collapse. In this imagined future, attention turns to Europa and its subsurface ocean. The Europa Breath project begins.</p><p class="project-role"><strong>My role</strong> Concept and structural design, 3D modeling and rendering, fabrication and installation.</p></div>
+    <aside class="project-facts" aria-label="Project details">
+      <p class="project-keywords"><span>Kinetic Installation</span> <span><span class="keyword-divider" aria-hidden="true">· </span>Extreme Environment Design</span></p>
+      <dl><div><dt>Tools</dt><dd>Blender, CAD</dd></div></dl>
+    </aside>
+  </div>
+</section>
+<div class="detail-hero wrap hero-europa-breath"><figure class="page-figure" data-art="europa/surface"><a class="image-open " href="../assets/europa/surface.webp" data-image="../assets/europa/surface.webp" data-set="story" data-caption="A rendering of the installation among icy ridges, with Jupiter rising behind it." aria-label="Enlarge image, A rendering of the installation among icy ridges, with Jupiter rising behind it." aria-haspopup="dialog"><img src="../assets/europa/surface.webp" alt="A rendering of the installation among icy ridges, with Jupiter rising behind it." width="1846" height="747" loading="eager" decoding="async" fetchpriority="high" srcset="../assets/europa/surface-sm.webp 905w, ../assets/europa/surface.webp 1846w" sizes="(max-width: 1520px) 91vw, 1360px"><span class="image-enlarge" aria-hidden="true"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7"/></svg></span></a></figure></div>
+<div class="story exploration-story wrap"><section id="system" class="chapter layers">
+  <div class="chapter-intro"><div><p class="eyebrow">Design principle</p><h2>Device System</h2></div>
+    <p>The “Breath of Europa” device is based on a mechanism coupling light-driven energy with chemical reactions, simulating the potential life-supporting cycles beneath Europa’s ice layer.</p></div>
+  <div class="model-switcher"><div class="model-choices" role="group" aria-label="View device layers"><button id="part-1" type="button" data-part="0" aria-controls="render-1" aria-pressed="true"><span>01</span>Frame</button><button id="part-2" type="button" data-part="1" aria-controls="render-2" aria-pressed="false"><span>02</span>Chambers</button><button id="part-3" type="button" data-part="2" aria-controls="render-3" aria-pressed="false"><span>03</span>Iris</button></div>
+    <div class="model-stage"><div class="model-panel" id="render-1" role="group" aria-labelledby="part-1"><figure class="page-figure" data-art="europa/frame"><a class="image-open " href="../assets/europa/frame.webp" data-image="../assets/europa/frame.webp" data-set="story" data-caption="Frame" aria-label="Enlarge image, The exposed radial frame, suspension points and central shaft." aria-haspopup="dialog"><img src="../assets/europa/frame.webp" alt="The exposed radial frame, suspension points and central shaft." width="838" height="1080" loading="lazy" decoding="async"><span class="image-enlarge" aria-hidden="true"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7"/></svg></span></a></figure><p>A radial frame supports the moving plates and the hanging elements.</p></div><div class="model-panel" id="render-2" role="group" aria-labelledby="part-2"><figure class="page-figure" data-art="europa/assembly"><a class="image-open " href="../assets/europa/assembly.webp" data-image="../assets/europa/assembly.webp" data-set="story" data-caption="Chambers" aria-label="Enlarge image, An exploded view of the plates above the suspended cylinders." aria-haspopup="dialog"><img src="../assets/europa/assembly.webp" alt="An exploded view of the plates above the suspended cylinders." width="838" height="1080" loading="lazy" decoding="async"><span class="image-enlarge" aria-hidden="true"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7"/></svg></span></a></figure><p>The vertical chambers would draw water from beneath the ice.</p></div><div class="model-panel" id="render-3" role="group" aria-labelledby="part-3"><figure class="page-figure" data-art="europa/cylinders"><a class="image-open " href="../assets/europa/cylinders.webp" data-image="../assets/europa/cylinders.webp" data-set="story" data-caption="Iris" aria-label="Enlarge image, The assembled iris above a cluster of translucent cylinders." aria-haspopup="dialog"><img src="../assets/europa/cylinders.webp" alt="The assembled iris above a cluster of translucent cylinders." width="838" height="1080" loading="lazy" decoding="async"><span class="image-enlarge" aria-hidden="true"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7"/></svg></span></a></figure><p>Overlapping blades open to collect the faint sunlight above the ice.</p></div></div></div>
+</section>
+<section id="iris" class="chapter mechanism">
+  <div class="chapter-intro"><div><p class="eyebrow">Kinematics</p><h2>Structural Design and Motion Logic</h2></div>
+    <p>The light collection module draws on the structure of a camera aperture. A gear and slotted linkage drive the iris. As a pin moves along the groove in each blade, the blades open and close.</p></div>
+  <div class="chapter-media count-3"><figure class="page-figure" data-art="europa/iris"><a class="image-open " href="../assets/europa/iris.webp" data-image="../assets/europa/iris.webp" data-set="story" data-caption="A blade and its guide slot, seen from above." aria-label="Enlarge image, Detail of the pivot pins and curved slots on the translucent iris." aria-haspopup="dialog"><img src="../assets/europa/iris.webp" alt="Detail of the pivot pins and curved slots on the translucent iris." width="2240" height="1181" loading="lazy" decoding="async" srcset="../assets/europa/iris-sm.webp 928w, ../assets/europa/iris.webp 2240w" sizes="(max-width: 740px) 92vw, (max-width: 1480px) 44vw, 660px"><span class="image-enlarge" aria-hidden="true"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7"/></svg></span></a><figcaption>A blade and its guide slot, seen from above.</figcaption></figure><figure class="page-figure" data-art="europa/gear"><a class="image-open " href="../assets/europa/gear.webp" data-image="../assets/europa/gear.webp" data-set="story" data-caption="The drive gear and ring." aria-label="Enlarge image, Plan view of the toothed ring and the small gear that drives it." aria-haspopup="dialog"><img src="../assets/europa/gear.webp" alt="Plan view of the toothed ring and the small gear that drives it." width="657" height="618" loading="lazy" decoding="async"><span class="image-enlarge" aria-hidden="true"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7"/></svg></span></a><figcaption>The drive gear and ring.</figcaption></figure><figure class="page-figure" data-art="europa/motion"><a class="image-open " href="../assets/europa/motion.webp" data-image="../assets/europa/motion.webp" data-set="story" data-caption="A pin travels along a slot." aria-label="Enlarge image, A linkage diagram shows the path of a pin as an iris blade pivots." aria-haspopup="dialog"><img src="../assets/europa/motion.webp" alt="A linkage diagram shows the path of a pin as an iris blade pivots." width="631" height="631" loading="lazy" decoding="async"><span class="image-enlarge" aria-hidden="true"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7"/></svg></span></a><figcaption>A pin travels along a slot.</figcaption></figure></div>
+</section>
+<section id="model" class="chapter fabrication">
+  <div class="chapter-intro"><div><p class="eyebrow">Fabrication</p><h2>Physical Model Making</h2></div>
+    <p>The model uses acrylic, metal bearings, mesh fabric and tracing paper.</p></div>
+  <div class="chapter-media count-3"><figure class="page-figure" data-art="europa/plan"><a class="image-open " href="../assets/europa/plan.webp" data-image="../assets/europa/plan.webp" data-set="story" data-caption="Plan, elevation and assembly views of the aperture." aria-label="Enlarge image, Plan, elevation and assembly views of the aperture." aria-haspopup="dialog"><img src="../assets/europa/plan.webp" alt="Plan, elevation and assembly views of the aperture." width="2044" height="1182" loading="lazy" decoding="async" srcset="../assets/europa/plan-sm.webp 920w, ../assets/europa/plan.webp 2044w" sizes="(max-width: 740px) 92vw, (max-width: 1480px) 44vw, 660px"><span class="image-enlarge" aria-hidden="true"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7"/></svg></span></a><figcaption>Plan, elevation and assembly views of the aperture.</figcaption></figure><figure class="page-figure" data-art="covers/europa"><a class="image-open " href="../assets/covers/europa.webp" data-image="../assets/covers/europa.webp" data-set="story" data-caption="Checking the fit of the surrounding ice panels in Blender." aria-label="Enlarge image, Blender rendering of the installation surrounded by translucent ice panels." aria-haspopup="dialog"><img src="../assets/covers/europa.webp" alt="Blender rendering of the installation surrounded by translucent ice panels." width="1920" height="1080" loading="lazy" decoding="async" srcset="../assets/covers/europa-sm.webp 860w, ../assets/covers/europa.webp 1920w" sizes="(max-width: 740px) 92vw, (max-width: 1480px) 44vw, 660px"><span class="image-enlarge" aria-hidden="true"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7"/></svg></span></a><figcaption>Checking the fit of the surrounding ice panels in Blender.</figcaption></figure><figure class="page-figure" data-art="europa/inside"><a class="image-open " href="../assets/europa/inside.webp" data-image="../assets/europa/inside.webp" data-set="story" data-caption="Looking up through the assembled structure." aria-label="Enlarge image, Looking up through the assembled structure." aria-haspopup="dialog"><img src="../assets/europa/inside.webp" alt="Looking up through the assembled structure." width="1940" height="1071" loading="lazy" decoding="async" srcset="../assets/europa/inside-sm.webp 850w, ../assets/europa/inside.webp 1940w" sizes="(max-width: 740px) 92vw, (max-width: 1480px) 44vw, 660px"><span class="image-enlarge" aria-hidden="true"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7"/></svg></span></a><figcaption>Looking up through the assembled structure.</figcaption></figure></div>
+</section>
+<section id="exhibition" class="chapter exhibit">
+  <div class="chapter-intro"><div><p class="eyebrow">Exhibition</p><h2>The Completed Installation</h2></div>
+    <p>The assembled structure and details of the suspended elements.</p></div>
+  <div class="chapter-media count-3"><figure class="page-figure" data-art="europa/lit"><a class="image-open " href="../assets/europa/lit.webp" data-image="../assets/europa/lit.webp" data-set="story" data-caption="The installation under exhibition lighting." aria-label="Enlarge image, The installation under exhibition lighting." aria-haspopup="dialog"><img src="../assets/europa/lit.webp" alt="The installation under exhibition lighting." width="2050" height="1537" loading="lazy" decoding="async" srcset="../assets/europa/lit-sm.webp 850w, ../assets/europa/lit.webp 2050w" sizes="(max-width: 740px) 92vw, (max-width: 1480px) 44vw, 660px"><span class="image-enlarge" aria-hidden="true"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7"/></svg></span></a><figcaption>The installation under exhibition lighting.</figcaption></figure><figure class="page-figure" data-art="europa/structure"><a class="image-open " href="../assets/europa/structure.webp" data-image="../assets/europa/structure.webp" data-set="story" data-caption="The structure in ambient light." aria-label="Enlarge image, The structure in ambient light." aria-haspopup="dialog"><img src="../assets/europa/structure.webp" alt="The structure in ambient light." width="1610" height="2147" loading="lazy" decoding="async" srcset="../assets/europa/structure-sm.webp 775w, ../assets/europa/structure.webp 1610w" sizes="(max-width: 740px) 92vw, (max-width: 1480px) 44vw, 660px"><span class="image-enlarge" aria-hidden="true"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7"/></svg></span></a><figcaption>The structure in ambient light.</figcaption></figure><figure class="page-figure" data-art="europa/spheres"><a class="image-open " href="../assets/europa/spheres.webp" data-image="../assets/europa/spheres.webp" data-set="story" data-caption="Installation details." aria-label="Enlarge image, Close-up of the suspended elements in the installation." aria-haspopup="dialog"><img src="../assets/europa/spheres.webp" alt="Close-up of the suspended elements in the installation." width="1980" height="1182" loading="lazy" decoding="async" srcset="../assets/europa/spheres-sm.webp 850w, ../assets/europa/spheres.webp 1980w" sizes="(max-width: 740px) 92vw, (max-width: 1480px) 44vw, 660px"><span class="image-enlarge" aria-hidden="true"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7"/></svg></span></a><figcaption>Installation details.</figcaption></figure></div>
+</section></div>
+</main>
+<footer class="site-footer wrap">
+  <div class="footer-contact"><span>Get in touch</span><a href="mailto:astraiachenyj9@gmail.com">astraiachenyj9@gmail.com</a></div>
+  <small>© 2026 Yujin Chen</small>
+  <nav class="footer-actions" aria-label="Footer navigation">
+    <a class="underlink" href="../assets/documents/Yujin-Chen-Resume.pdf" target="_blank" rel="noopener">Resume<svg class="icon diagonal" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 20 20 4M5 4h15v15"/></svg></a>
+    <a class="underlink back-top" href="#top">Back to top<svg class="icon up" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21V3M4 11l8-8 8 8"/></svg></a>
+  </nav>
+</footer>
+<dialog class="lightbox" aria-label="Image viewer">
+  <div class="viewer-head">
+    <p class="lightbox-caption" id="lightbox-caption"></p>
+    <div class="viewer-actions">
+      <button type="button" class="lightbox-zoom">Zoom in</button>
+      <button type="button" class="lightbox-close" aria-label="Close image viewer"><svg class="icon close" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 5l14 14M19 5 5 19"/></svg><span>Close</span></button>
+    </div>
+  </div>
+  <div class="lightbox-scroll" tabindex="0" aria-label="Image. Press Enter to change magnification."></div>
+  <div class="viewer-foot">
+    <div class="viewer-pages" hidden><button class="round-control gallery-arrow" type="button" data-step="-1" aria-label="Previous image"><svg class="icon left" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 12H3m8-8-8 8 8 8"/></svg></button><span class="image-counter" aria-live="polite"></span><button class="round-control gallery-arrow" type="button" data-step="1" aria-label="Next image"><svg class="icon right" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 12h18M13 4l8 8-8 8"/></svg></button></div>
+    <p class="viewer-hint">Select the image to zoom</p>
+  </div>
+</dialog>
+</body>
+</html>
